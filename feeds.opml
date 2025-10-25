@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<opml version="2.0">
+  <head>
+    <title>Nibir's Feed</title>
+    <dateCreated>Sat Oct 25 21:41:30 GMT+05:30 2025</dateCreated>
+  </head>
+  <body>
+    <outline isDefault="true" text="Default" title="Default" />
+    <outline isDefault="false" text="Commentary" title="Commentary">    <outline isFullContent="true" htmlUrl="https://www.theintrinsicperspective.com/feed" text="The Intrinsic Perspective" title="The Intrinsic Perspective" isNotification="false" isBrowser="false" xmlUrl="https://www.theintrinsicperspective.com/feed" />
+</outline>
+    <outline isDefault="false" text="Literature" title="Literature">    <outline isFullContent="true" htmlUrl="https://www.amugofinsights.org/blog/rss/" text="A Mug of Insights" title="A Mug of Insights" isNotification="false" isBrowser="false" xmlUrl="https://www.amugofinsights.org/blog/rss/" />
+</outline>
+    <outline isDefault="false" text="People" title="People">    <outline isFullContent="true" htmlUrl="https://ramblingsofliteraturefreak.substack.com/feed" text="Ramblings of an Intp" title="Ramblings of an Intp" isNotification="false" isBrowser="false" xmlUrl="https://ramblingsofliteraturefreak.substack.com/feed" />
+    <outline isFullContent="true" htmlUrl="https://itsmanah.substack.com/feed" text="Hopelessly Optimistic" title="Hopelessly Optimistic" isNotification="false" isBrowser="false" xmlUrl="https://itsmanah.substack.com/feed" />
+</outline>
+  </body>
+</opml>

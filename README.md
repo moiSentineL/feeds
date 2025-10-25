@@ -5,6 +5,7 @@ This repo contains all the newsletter feeds that I like to read.
 Why place it here? Well, I use GitHub as my backup. 
 
 It's all in the [feeds.txt](/feeds.txt) file.
+Or, better yet, get the [feeds.opml](/feeds.opml)!
 
 ### Tools to read this stuff
 
